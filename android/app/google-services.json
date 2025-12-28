@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "155920631194",
+    "project_id": "tenantapp-fc255",
+    "storage_bucket": "tenantapp-fc255.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155920631194:android:bba44daa9e73897e2b6623",
+        "android_client_info": {
+          "package_name": "com.example.tenantapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMKvHS8gUFl2BvYFa1sXPDEj9heDWbzAM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
